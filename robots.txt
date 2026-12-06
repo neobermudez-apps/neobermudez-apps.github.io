@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neobermudez-apps.github.io/sitemap.xml
